@@ -9,7 +9,7 @@ using Microsoft.AspNetCore.Mvc;
 namespace Fleet.API.Controllers;
 
 [ApiController]
-[Route("api/orders")]
+[Route("api/vehicles")]
 public class VehiclesController(IMediator mediator) : ControllerBase
 {
     [HttpGet]
@@ -41,7 +41,7 @@ public class VehiclesController(IMediator mediator) : ControllerBase
         return CreatedAtAction(nameof(GetById), new { id = result.VehicleId }, result);
     }
     
-    [HttpPatch("{id}/Status")]
+    [HttpPatch("{id}/state")]
     public async Task<IActionResult> UpdateQuantity([FromRoute] string id, [FromBody] ModifyVehicleRequest request,CancellationToken cancellationToken = default)
     {
         var result = await mediator.Send(new ModifyVehicleCommand(id, request.Status), cancellationToken);
