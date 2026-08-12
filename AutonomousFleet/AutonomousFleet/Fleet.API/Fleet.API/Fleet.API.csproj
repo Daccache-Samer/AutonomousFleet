@@ -6,4 +6,9 @@
         <ImplicitUsings>enable</ImplicitUsings>
     </PropertyGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\Fleet.Application\Fleet.Application.csproj" />
+      <ProjectReference Include="..\Fleet.Infrastructure\Fleet.Infrastructure.csproj" />
+    </ItemGroup>
+
 </Project>
