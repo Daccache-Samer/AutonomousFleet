@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fleet.API", "Fleet.API\Fleet.API.csproj", "{5B446D81-1CD3-4250-84A5-78C8C73AF54D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fleet.Domain", "Fleet.Domain\Fleet.Domain.csproj", "{34960FBB-8B74-4169-93F5-F2A95B225FE2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fleet.Application", "Fleet.Application\Fleet.Application.csproj", "{71CC7219-4926-4904-AD4D-0353D6F627DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fleet.Infrastructure", "Fleet.Infrastructure\Fleet.Infrastructure.csproj", "{C431C460-2FA8-40C9-98DF-51E6C583347D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B446D81-1CD3-4250-84A5-78C8C73AF54D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B446D81-1CD3-4250-84A5-78C8C73AF54D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B446D81-1CD3-4250-84A5-78C8C73AF54D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B446D81-1CD3-4250-84A5-78C8C73AF54D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34960FBB-8B74-4169-93F5-F2A95B225FE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34960FBB-8B74-4169-93F5-F2A95B225FE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34960FBB-8B74-4169-93F5-F2A95B225FE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34960FBB-8B74-4169-93F5-F2A95B225FE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71CC7219-4926-4904-AD4D-0353D6F627DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71CC7219-4926-4904-AD4D-0353D6F627DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71CC7219-4926-4904-AD4D-0353D6F627DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71CC7219-4926-4904-AD4D-0353D6F627DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C431C460-2FA8-40C9-98DF-51E6C583347D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C431C460-2FA8-40C9-98DF-51E6C583347D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C431C460-2FA8-40C9-98DF-51E6C583347D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C431C460-2FA8-40C9-98DF-51E6C583347D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
